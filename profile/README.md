@@ -1,8 +1,8 @@
 # Eugo
 
-Eugo is a managed cloud HPC platform (HPC-as-a-Service) on AWS.
+Eugo is the Performance Cloud. We are making high performance computing (HPC) the default for AI, agents, scientific discovery and enterprise data. Eugo is a managed cloud HPC platform (HPC-as-a-Service) on AWS.
 
-**The Performance Cloud.** Eugo has no queue: you launch a cluster and dispatch work to it. Eugo runs managed Ray clusters.
+Eugo has no queue: you launch a cluster and dispatch work to it. Eugo runs managed Ray clusters.
 
 - **Website:** [eugo.io](https://eugo.io), with [the platform](https://eugo.io/platform) and
   [cloud HPC platforms compared](https://eugo.io/answers/cloud-hpc-platforms-compared)
